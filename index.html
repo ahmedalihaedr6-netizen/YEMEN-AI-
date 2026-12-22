@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101322">
+<title>YEMEN AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><b>YEMEN AI</b><small>مساعدك الإبداعي</small></div></div>
+    <button class="new-chat" id="newChat">＋ محادثة جديدة</button>
+    <div class="side-label">مساحة العمل</div>
+    <button class="nav-item active" data-view="chat">◉ <span>المحادثة الذكية</span></button>
+    <button class="nav-item" data-view="images">▧ <span>إنشاء الصور</span><em>قريباً</em></button>
+    <button class="nav-item" data-view="video">▷ <span>إنشاء الفيديو</span><em>قريباً</em></button>
+    <button class="nav-item" data-view="voice">♫ <span>الصوت</span><em>قريباً</em></button>
+    <div class="sidebar-bottom"><span class="status-dot"></span> الواجهة الأولية تعمل محلياً</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn mobile-menu" id="menuBtn" aria-label="القائمة">☰</button>
+      <div class="top-title">مساحة العمل <span class="beta">نسخة تجريبية</span></div>
+      <button class="profile" title="الملف الشخصي">YA</button>
+    </header>
+
+    <section class="view active" id="chatView">
+      <div class="welcome" id="welcome">
+        <div class="orb"><span>✦</span></div>
+        <p class="eyebrow">مرحباً بك في عالمك الإبداعي</p>
+        <h1>أهلاً بك في <span>YEMEN AI</span></h1>
+        <p class="sub">ماذا تريد أن ننجز اليوم؟ ابدأ بسؤال أو اختر إحدى المهام.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="اكتب لي قصة قصيرة مشوقة">✎ <span>اكتب قصة مشوقة</span></button>
+          <button class="suggestion" data-prompt="ساعدني في ابتكار فكرة فيديو احترافي">▷ <span>ابتكر فكرة فيديو</span></button>
+          <button class="suggestion" data-prompt="اشرح لي موضوعاً صعباً بطريقة سهلة">⌘ <span>اشرح لي درساً</span></button>
+        </div>
+      </div>
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <form class="composer" id="chatForm">
+        <textarea id="prompt" rows="1" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك"></textarea>
+        <div class="composer-foot">
+          <span>YEMEN AI · نموذج واجهة أولي</span>
+          <button class="send-btn" type="submit" aria-label="إرسال">➤</button>
+        </div>
+      </form>
+      <p class="disclaimer">هذه نسخة واجهة أولية؛ الردود الحالية تجريبية وليست متصلة بعد بنموذج ذكاء اصطناعي.</p>
+    </section>
+
+    <section class="view tool-view" id="imagesView">
+      <div class="tool-icon">▧</div><p class="eyebrow">مختبر الإبداع</p><h1>إنشاء الصور</h1>
+      <p>سنضيف هنا توليد الصور من وصفك وربط خدمة مناسبة ذات حصة مجانية.</p>
+      <div class="coming">ميزة قيد التجهيز <span>قريباً</span></div>
+    </section>
+    <section class="view tool-view" id="videoView">
+      <div class="tool-icon">▷</div><p class="eyebrow">استوديو الفيديو</p><h1>إنشاء الفيديو</h1>
+      <p>سنجهّز مساحة لتحويل الأفكار إلى مشاهد، ثم نربط مولّد فيديو متاحاً.</p>
+      <div class="coming">ميزة قيد التجهيز <span>قريباً</span></div>
+    </section>
+    <section class="view tool-view" id="voiceView">
+      <div class="tool-icon">♫</div><p class="eyebrow">تفاعل طبيعي</p><h1>الصوت</h1>
+      <p>سيضاف التحدث والاستماع بعد تجهيز المحادثة الأساسية.</p>
+      <div class="coming">ميزة قيد التجهيز <span>قريباً</span></div>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
